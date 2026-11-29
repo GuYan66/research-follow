@@ -9204,7 +9204,35 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-11-28.json"
+    },
+    "2611.33314": {
+      "work_id": "2611.33314",
+      "kind": "paper",
+      "title": "Building a Unified Inline Code Editing Model for GitHub Copilot",
+      "date": "2026-11-29",
+      "published": "2026-11-24T19:05:07+00:00",
+      "arxiv_id": "2611.33314",
+      "group_ids": [
+        "tsinghua-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-11-29.json"
+    },
+    "2611.31822": {
+      "work_id": "2611.31822",
+      "kind": "paper",
+      "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
+      "date": "2026-11-29",
+      "published": "2026-11-24T02:17:04+00:00",
+      "arxiv_id": "2611.31822",
+      "group_ids": [
+        "tsinghua-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-11-29.json"
     }
   },
-  "last_updated": "2026-11-28T07:56:44.843693+00:00"
+  "last_updated": "2026-11-29T07:34:30.174004+00:00"
 }
