@@ -9232,7 +9232,49 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-11-29.json"
+    },
+    "blog-new-model-helps-ai-and-humans-team-up-ef-5f7eaf01": {
+      "work_id": "blog-new-model-helps-ai-and-humans-team-up-ef-5f7eaf01",
+      "kind": "blog",
+      "title": "A new model helps AI and humans team up effectively",
+      "date": "2026-11-30",
+      "published": "2026-11-30T05:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-11-30.json"
+    },
+    "2611.37735": {
+      "work_id": "2611.37735",
+      "kind": "paper",
+      "title": "Reinforcement Learning for VLAs Requires Updating Only a Single Layer",
+      "date": "2026-11-30",
+      "published": "2026-11-27T16:48:53+00:00",
+      "arxiv_id": "2611.37735",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-11-30.json"
+    },
+    "2611.35388": {
+      "work_id": "2611.35388",
+      "kind": "paper",
+      "title": "Token-Level Credit Assignment via In-Context Value Learning",
+      "date": "2026-11-30",
+      "published": "2026-11-26T01:18:09+00:00",
+      "arxiv_id": "2611.35388",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-11-30.json"
     }
   },
-  "last_updated": "2026-11-29T07:34:30.174004+00:00"
+  "last_updated": "2026-11-30T08:32:35.811813+00:00"
 }
