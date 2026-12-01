@@ -9274,7 +9274,175 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-11-30.json"
+    },
+    "blog-mit-dario-gil-says-we-are-middle-computi-b60e448a": {
+      "work_id": "blog-mit-dario-gil-says-we-are-middle-computi-b60e448a",
+      "kind": "blog",
+      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "date": "2026-12-01",
+      "published": "2026-11-30T21:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "2611.41696": {
+      "work_id": "2611.41696",
+      "kind": "paper",
+      "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+      "date": "2026-12-01",
+      "published": "2026-11-30T17:31:59+00:00",
+      "arxiv_id": "2611.41696",
+      "group_ids": [
+        "meta-fair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "blog-forgotten-or-just-hidden-stress-testing--87e64c8a": {
+      "work_id": "blog-forgotten-or-just-hidden-stress-testing--87e64c8a",
+      "kind": "blog",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "date": "2026-12-01",
+      "published": "2026-11-30T17:00:54+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "microsoft-research"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "blog-google-antigravity-varun-mohan-408c7036": {
+      "work_id": "blog-google-antigravity-varun-mohan-408c7036",
+      "kind": "blog",
+      "title": "How agents are reshaping software engineering",
+      "date": "2026-12-01",
+      "published": "2026-11-30T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "blog-predicting-alignment-generalization-with-47eb6ee5": {
+      "work_id": "blog-predicting-alignment-generalization-with-47eb6ee5",
+      "kind": "blog",
+      "title": "Predicting Alignment Generalization with Value Representations",
+      "date": "2026-12-01",
+      "published": "2026-11-30T14:58:17+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "cmu-ml"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "blog-netomi-2026-ea431816": {
+      "work_id": "blog-netomi-2026-ea431816",
+      "kind": "blog",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "date": "2026-12-01",
+      "published": "2026-11-30T08:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "2611.40248": {
+      "work_id": "2611.40248",
+      "kind": "paper",
+      "title": "Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking",
+      "date": "2026-12-01",
+      "published": "2026-11-30T01:23:19+00:00",
+      "arxiv_id": "2611.40248",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "blog-people-must-remain-in-control-of-the-fut-89697d66": {
+      "work_id": "blog-people-must-remain-in-control-of-the-fut-89697d66",
+      "kind": "blog",
+      "title": "People must remain in control of the future",
+      "date": "2026-12-01",
+      "published": "2026-11-30T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "blog-smart-biz-it-dots-22c33312": {
+      "work_id": "blog-smart-biz-it-dots-22c33312",
+      "kind": "blog",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "date": "2026-12-01",
+      "published": "2026-11-30T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "2611.39249": {
+      "work_id": "2611.39249",
+      "kind": "paper",
+      "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+      "date": "2026-12-01",
+      "published": "2026-11-29T02:26:49+00:00",
+      "arxiv_id": "2611.39249",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "2611.39194": {
+      "work_id": "2611.39194",
+      "kind": "paper",
+      "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+      "date": "2026-12-01",
+      "published": "2026-11-29T00:55:22+00:00",
+      "arxiv_id": "2611.39194",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
+    },
+    "2611.38518": {
+      "work_id": "2611.38518",
+      "kind": "paper",
+      "title": "Vision Pretraining for Efficient Online Reinforcement Learning",
+      "date": "2026-12-01",
+      "published": "2026-11-28T04:41:28+00:00",
+      "arxiv_id": "2611.38518",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-01.json"
     }
   },
-  "last_updated": "2026-11-30T08:32:35.811813+00:00"
+  "last_updated": "2026-12-01T16:12:50.223381+00:00"
 }
