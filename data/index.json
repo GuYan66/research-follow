@@ -9568,7 +9568,273 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-12-02.json"
+    },
+    "blog-could-ai-be-used-predict-pregnancy-compl-75603363": {
+      "work_id": "blog-could-ai-be-used-predict-pregnancy-compl-75603363",
+      "kind": "blog",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "date": "2026-12-04",
+      "published": "2026-12-03T22:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-seeing-future-with-enterprise-ai-kalyan--7b2744e8": {
+      "work_id": "blog-seeing-future-with-enterprise-ai-kalyan--7b2744e8",
+      "kind": "blog",
+      "title": "Seeing the future with enterprise AI",
+      "date": "2026-12-04",
+      "published": "2026-12-03T21:35:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-google-ai-updates-november-2026-f08070b6": {
+      "work_id": "blog-google-ai-updates-november-2026-f08070b6",
+      "kind": "blog",
+      "title": "The latest AI news we announced in November 2026",
+      "date": "2026-12-04",
+      "published": "2026-12-03T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-intuit-51f49b05": {
+      "work_id": "blog-intuit-51f49b05",
+      "kind": "blog",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "date": "2026-12-04",
+      "published": "2026-12-03T14:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-how-we-measure-alignment-857f59ac": {
+      "work_id": "blog-how-we-measure-alignment-857f59ac",
+      "kind": "blog",
+      "title": "How we measure alignment",
+      "date": "2026-12-04",
+      "published": "2026-12-03T12:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-pillsbury-42f8e9e4": {
+      "work_id": "blog-pillsbury-42f8e9e4",
+      "kind": "blog",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "date": "2026-12-04",
+      "published": "2026-12-03T08:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-leave-a-nest-00b6a46f": {
+      "work_id": "blog-leave-a-nest-00b6a46f",
+      "kind": "blog",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "date": "2026-12-04",
+      "published": "2026-12-02T20:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "2612.04362": {
+      "work_id": "2612.04362",
+      "kind": "paper",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "date": "2026-12-04",
+      "published": "2026-12-02T18:59:55+00:00",
+      "arxiv_id": "2612.04362",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "2612.03534": {
+      "work_id": "2612.03534",
+      "kind": "paper",
+      "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
+      "date": "2026-12-04",
+      "published": "2026-12-02T09:56:17+00:00",
+      "arxiv_id": "2612.03534",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-joint-statement-post-quantum-cryptograph-9e80285a": {
+      "work_id": "blog-joint-statement-post-quantum-cryptograph-9e80285a",
+      "kind": "blog",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "date": "2026-12-04",
+      "published": "2026-12-02T08:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "2612.03329": {
+      "work_id": "2612.03329",
+      "kind": "paper",
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "date": "2026-12-04",
+      "published": "2026-12-02T07:38:38+00:00",
+      "arxiv_id": "2612.03329",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-expanding-our-salesforce-partnership-f6ff7d24": {
+      "work_id": "blog-expanding-our-salesforce-partnership-f6ff7d24",
+      "kind": "blog",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "date": "2026-12-04",
+      "published": "2026-12-02T01:05:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-godaddy-709ce87e": {
+      "work_id": "blog-godaddy-709ce87e",
+      "kind": "blog",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "date": "2026-12-04",
+      "published": "2026-12-02T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "blog-momentic-c610405c": {
+      "work_id": "blog-momentic-c610405c",
+      "kind": "blog",
+      "title": "Momentic builds software tests that adapt as products change",
+      "date": "2026-12-04",
+      "published": "2026-12-02T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "2612.02556": {
+      "work_id": "2612.02556",
+      "kind": "paper",
+      "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+      "date": "2026-12-04",
+      "published": "2026-12-01T17:56:47+00:00",
+      "arxiv_id": "2612.02556",
+      "group_ids": [
+        "sjtu-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "2612.00146": {
+      "work_id": "2612.00146",
+      "kind": "paper",
+      "title": "ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation",
+      "date": "2026-12-04",
+      "published": "2026-11-30T19:00:22+00:00",
+      "arxiv_id": "2612.00146",
+      "group_ids": [
+        "sjtu-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "2611.39356": {
+      "work_id": "2611.39356",
+      "kind": "paper",
+      "title": "Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport",
+      "date": "2026-12-04",
+      "published": "2026-11-29T05:25:26+00:00",
+      "arxiv_id": "2611.39356",
+      "group_ids": [
+        "tsinghua-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "2611.38520": {
+      "work_id": "2611.38520",
+      "kind": "paper",
+      "title": "Sharpness of the Dini condition in Livšic's theorem and the Mañé lemma",
+      "date": "2026-12-04",
+      "published": "2026-11-28T04:46:06+00:00",
+      "arxiv_id": "2611.38520",
+      "group_ids": [
+        "tsinghua-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
+    },
+    "2611.38170": {
+      "work_id": "2611.38170",
+      "kind": "paper",
+      "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",
+      "date": "2026-12-04",
+      "published": "2026-11-27T19:00:22+00:00",
+      "arxiv_id": "2611.38170",
+      "group_ids": [
+        "sjtu-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-04.json"
     }
   },
-  "last_updated": "2026-12-02T21:40:17.684652+00:00"
+  "last_updated": "2026-12-04T01:17:56.908402+00:00"
 }
