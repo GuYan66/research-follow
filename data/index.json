@@ -9834,7 +9834,105 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-12-04.json"
+    },
+    "blog-fantasticml-07d80268": {
+      "work_id": "blog-fantasticml-07d80268",
+      "kind": "blog",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "date": "2026-12-05",
+      "published": "2026-12-05T09:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-05.json"
+    },
+    "blog-safety-nudges-supporting-user-judgment-i-bc32d5ce": {
+      "work_id": "blog-safety-nudges-supporting-user-judgment-i-bc32d5ce",
+      "kind": "blog",
+      "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+      "date": "2026-12-05",
+      "published": "2026-12-05T05:11:19+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "cmu-ml"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-05.json"
+    },
+    "blog-expanding-ai-access-california-governmen-ba55e607": {
+      "work_id": "blog-expanding-ai-access-california-governmen-ba55e607",
+      "kind": "blog",
+      "title": "Expanding AI access for California’s public servants",
+      "date": "2026-12-05",
+      "published": "2026-12-04T16:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-05.json"
+    },
+    "blog-bair-at-neurips-2026-6b9e1d61": {
+      "work_id": "blog-bair-at-neurips-2026-6b9e1d61",
+      "kind": "blog",
+      "title": "BAIR at NeurIPS 2026",
+      "date": "2026-12-05",
+      "published": "2026-12-04T09:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-05.json"
+    },
+    "blog-sierra-internal-ai-codex-61c5909c": {
+      "work_id": "blog-sierra-internal-ai-codex-61c5909c",
+      "kind": "blog",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "date": "2026-12-05",
+      "published": "2026-12-04T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-05.json"
+    },
+    "blog-fcs2-db6700ff": {
+      "work_id": "blog-fcs2-db6700ff",
+      "kind": "blog",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "date": "2026-12-05",
+      "published": "2026-12-03T09:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-05.json"
+    },
+    "blog-peel-78fb25d4": {
+      "work_id": "blog-peel-78fb25d4",
+      "kind": "blog",
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "date": "2026-12-05",
+      "published": "2026-12-02T09:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-05.json"
     }
   },
-  "last_updated": "2026-12-04T01:17:56.908402+00:00"
+  "last_updated": "2026-12-05T07:55:10.730264+00:00"
 }
