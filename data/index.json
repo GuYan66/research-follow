@@ -9932,7 +9932,21 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-12-05.json"
+    },
+    "blog-joint-statement-recent-advances-cryptogr-31d91ed8": {
+      "work_id": "blog-joint-statement-recent-advances-cryptogr-31d91ed8",
+      "kind": "blog",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "date": "2026-12-06",
+      "published": "2026-12-05T09:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-06.json"
     }
   },
-  "last_updated": "2026-12-05T07:55:10.730264+00:00"
+  "last_updated": "2026-12-06T07:42:33.037313+00:00"
 }
