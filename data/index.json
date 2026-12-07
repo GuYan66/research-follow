@@ -9946,7 +9946,49 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-12-06.json"
+    },
+    "blog-carnegie-mellon-at-neurips-2026-80423c41": {
+      "work_id": "blog-carnegie-mellon-at-neurips-2026-80423c41",
+      "kind": "blog",
+      "title": "Carnegie Mellon at NeurIPS 2026",
+      "date": "2026-12-07",
+      "published": "2026-12-07T02:54:52+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "cmu-ml"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-07.json"
+    },
+    "2612.07934": {
+      "work_id": "2612.07934",
+      "kind": "paper",
+      "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+      "date": "2026-12-07",
+      "published": "2026-12-04T18:34:49+00:00",
+      "arxiv_id": "2612.07934",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-07.json"
+    },
+    "2612.06391": {
+      "work_id": "2612.06391",
+      "kind": "paper",
+      "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+      "date": "2026-12-07",
+      "published": "2026-12-03T18:59:00+00:00",
+      "arxiv_id": "2612.06391",
+      "group_ids": [
+        "meta-fair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-07.json"
     }
   },
-  "last_updated": "2026-12-06T07:42:33.037313+00:00"
+  "last_updated": "2026-12-07T08:23:05.633506+00:00"
 }
