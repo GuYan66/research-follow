@@ -1,0 +1,1451 @@
+{
+  "date": "2026-12-08",
+  "groups": [
+    "openai",
+    "google-deepmind",
+    "google-research",
+    "anthropic",
+    "meta-fair",
+    "microsoft-research",
+    "berkeley-bair",
+    "stanford-ai",
+    "mit-csail",
+    "cmu-ml",
+    "deepseek",
+    "zhipu-ai",
+    "moonshot-ai",
+    "bytedance-seed",
+    "alibaba-qwen",
+    "minimax",
+    "stepfun",
+    "tsinghua-ai",
+    "pku-ai",
+    "shanghai-ai-lab",
+    "sjtu-ai",
+    "msra"
+  ],
+  "window_days": 7,
+  "works": [
+    {
+      "work_id": "blog-kaggle-ai-evaluation-intensive-course-ja-618f6f1b",
+      "kind": "blog",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published": "2026-12-07T18:00:00+00:00",
+      "updated": "2026-12-07T18:00:00+00:00",
+      "summary": "Abstract intersecting boxes",
+      "source": "blog",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/google-deepmind/rss/",
+      "blog_label": "Google DeepMind Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-demis-hassabis-what-does-it-mean-be-scie-67178669",
+      "kind": "blog",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "published": "2026-12-07T14:00:00+00:00",
+      "updated": "2026-12-07T14:00:00+00:00",
+      "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+      "source": "blog",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "blog_label": "MIT News · AI",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.10550",
+      "kind": "paper",
+      "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+      "url": "https://arxiv.org/abs/2612.10550",
+      "published": "2026-12-07T07:52:36+00:00",
+      "updated": "2026-12-07T07:52:36+00:00",
+      "summary": "Human-in-the-loop DAgger improves a robot policy by training on human corrections of its failures. Correcting a dexterous hand requires feedback of the policy's intended action and of the hand's contact with the object. A takeover replaces the policy's command with the human's and conveys nothing about the policy's intention. The command can then jump and disturb a grasped object, and the human can introduce large motion strategy changes. We present Dex-DAgger, a remote compliant DAgger system for long-horizon, contact-rich dexterous hand tasks such as tool use and in-hand rotation. Dex-DAgger leverages compliance control to render policy-intention and environment-contact feedback through an active glove. The human can thus correct the hand while the policy keeps running, and return toward it before hand-back. The 16-degree-of-freedom glove is kinematically matched to joints of the target robot hand and synchronized to the running policy. With one round of 20 corrective episodes per task, Dex-DAgger raises the average end-to-end success of a post-trained GR00T 2 world-action model on six real-robot tasks from 0.29 to 0.69. The same number of additional demonstrations reaches 0.30, and takeover DAgger on the same synchronized glove reaches 0.48. These results show that remote compliant correction and kinematically matched hardware together enable learning for highly dexterous manipulation. Videos are available at: https://research.nvidia.com/labs/gear/dex-dagger/",
+      "source": "arxiv",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [
+        "pieter-abbeel"
+      ],
+      "member_names": [
+        "Pieter Abbeel"
+      ],
+      "authors": [
+        "Alvin Zhu",
+        "Mengda Xu",
+        "Yifan Hou",
+        "Shenli Yuan",
+        "Ken Goldberg",
+        "Pieter Abbeel",
+        "Linxi \"Jim\" Fan",
+        "Yuke Zhu"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "2612.10550",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.10550v1",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "blog-carnegie-mellon-at-neurips-2026-80423c41",
+      "kind": "blog",
+      "title": "Carnegie Mellon at NeurIPS 2026",
+      "url": "https://blog.ml.cmu.edu/2026/12/06/carnegie-mellon-at-neurips-2026/",
+      "published": "2026-12-07T02:54:52+00:00",
+      "updated": "2026-12-07T02:54:52+00:00",
+      "summary": "CMU researchers are presenting 246 papers at the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), held from December 6-12 at the International Convention Centre in Sydney, Australia. Here is a quick overview of the areas our researchers are working on: Here are our most frequent collaborator institutions: CMU at NeurIPS 2026 Table of Contents Oral Papers Spotlight Papers Poster Papers Applications Computer Vision Data-centric AI Deep Learning General Machine Learning Optimization Probabilistic Methods Reinforcement Learning Social Aspects Theory Uncategorized",
+      "source": "blog",
+      "group_ids": [
+        "cmu-ml"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.ml.cmu.edu/feed/",
+      "blog_label": "ML@CMU Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.09537",
+      "kind": "paper",
+      "title": "Self-Cleaning Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.09537",
+      "published": "2026-12-06T09:09:03+00:00",
+      "updated": "2026-12-06T09:09:03+00:00",
+      "summary": "We present Self-Cleaning Diffusion, a principled and effective framework for training diffusion models from heterogeneous data. In many domains, high-quality data is scarce or expensive to collect, while low-quality and out-of-distribution (OOD) data is abundant. Leveraging these ubiquitous samples is critical for scaling generative models. Still, principled techniques remain elusive, leaving practitioners to rely on simple heuristics such as high-quality finetuning or explicit quality conditioning. Self-Cleaning Diffusion bridges this gap by decoupling data correction from prior learning. We first train a transport map between the abundant OOD and the limited in-distribution samples. We then train an unconditional generative prior on a mixture of the few in-distribution samples and noisy versions of the transported points. Crucially, this noise injection prevents learning errors in the transport map from propagating to the generative prior. Theoretically, we demonstrate that transporting OOD samples towards the empirical proxy reduces the distance to the underlying distribution under mild assumptions. Empirically, we achieve state-of-the-art results across a diverse range of settings, from mitigating synthetic corruptions to increasing diversity and transcending dataset quality.",
+      "source": "arxiv",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "member_ids": [
+        "antonio-torralba"
+      ],
+      "member_names": [
+        "Antonio Torralba"
+      ],
+      "authors": [
+        "Adrian Rodriguez-Munoz",
+        "Adam Klivans",
+        "Antonio Torralba",
+        "Constantinos Daskalakis",
+        "Giannis Daras"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "2612.09537",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.09537v1",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "2612.09497",
+      "kind": "paper",
+      "title": "EXPO2: Performant Expressive Policy RL That Works Out of the Box",
+      "url": "https://arxiv.org/abs/2612.09497",
+      "published": "2026-12-06T08:10:44+00:00",
+      "updated": "2026-12-06T08:10:44+00:00",
+      "summary": "For reinforcement learning (RL) with expressive policies, such as diffusion and flow-matching policies, to be practical, it must be both performant, reaching high success with few environment samples, and easy to use, working out of the box without per-task tuning. EXPO made progress toward both by training the expressive policy only with a stable supervised objective, while a lightweight edit policy and Q-based selection improve on its samples. We view EXPO as alternating between an improvement step, which searches for better actions, and an amortization step, which distills them into the expressive policy. Because amortization can only be as good as the actions it imitates, performance is determined by the improvement step. That step, however, relies on the critic's value estimates, which are prone to errors such as overestimation bias, and a stronger improvement step is more likely to exploit the errors in critic learning. We propose EXPO2, which trains several edit policies, each with its own critic ensemble. Each set nominates its best action, and the nominees are scored by the critics of all sets. Because each executed action must also be valued highly by critics that did not propose it, selection is less able to exploit any single critic's errors, enabling a stronger improvement step. Across 10 challenging sparse-reward tasks, EXPO2 is 1.9x more sample efficient than EXPO and 2.9x more sample efficient than the next strongest prior method.",
+      "source": "arxiv",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "member_ids": [
+        "chelsea-finn"
+      ],
+      "member_names": [
+        "Chelsea Finn"
+      ],
+      "authors": [
+        "Perry Dong",
+        "Kevin On",
+        "Junik Bae",
+        "Dorsa Sadigh",
+        "Chelsea Finn"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "2612.09497",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.09497v1",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "blog-joint-statement-recent-advances-cryptogr-31d91ed8",
+      "kind": "blog",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05T09:00:00+00:00",
+      "updated": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-fantasticml-07d80268",
+      "kind": "blog",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "published": "2026-12-05T09:00:00+00:00",
+      "updated": "2026-12-05T09:00:00+00:00",
+      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML. We built FantasticML to supply that verification: an expert-verified benchmark of 48 tasks at the active fronti",
+      "source": "blog",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "blog_label": "BAIR Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.07934",
+      "kind": "paper",
+      "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+      "url": "https://arxiv.org/abs/2612.07934",
+      "published": "2026-12-04T18:34:49+00:00",
+      "updated": "2026-12-04T18:34:49+00:00",
+      "summary": "Robots operating in the real world require high-frequency control to respond to their surroundings in real time. Yet existing robot-use agents rely on slow, deliberative System 2 reasoning, often at the expense of real-time responsiveness. We introduce robot-dev agents, which do full-stack robot development with zero task-specific human demos. The agent builds the environment, generates data in it, trains a policy, and autonomously iterates this process to develop a policy that deploys in the real world. The agent reasons during development, and the robot runs a fast policy in the real world. We build Cléo, a robot-dev agent whose policies are fast, agile, reactive, precise, and forceful across tasks from reactive control and precision manipulation to multi-arm coordination.",
+      "source": "arxiv",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [
+        "pieter-abbeel"
+      ],
+      "member_names": [
+        "Pieter Abbeel"
+      ],
+      "authors": [
+        "Junyi Zhang",
+        "Wenli Xiao",
+        "Zihan Wang",
+        "Jiaxin Ge",
+        "Chuyao Fu",
+        "Haozhe Jiang",
+        "Ken Zheng",
+        "Shaofeng Yin",
+        "Xiuyu Li",
+        "Pieter Abbeel",
+        "Guanya Shi",
+        "Trevor Darrell",
+        "Angjoo Kanazawa",
+        "Haiwen Feng"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "2612.07934",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.07934v1",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "blog-expanding-ai-access-california-governmen-ba55e607",
+      "kind": "blog",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published": "2026-12-04T16:00:00+00:00",
+      "updated": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-bair-at-neurips-2026-6b9e1d61",
+      "kind": "blog",
+      "title": "BAIR at NeurIPS 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+      "published": "2026-12-04T09:00:00+00:00",
+      "updated": "2026-12-04T09:00:00+00:00",
+      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies. December 6–13, 2026 Sydney · Atlanta · Paris Times are local to each site 224 Papers 168 main track · 51 evaluations &",
+      "source": "blog",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "blog_label": "BAIR Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-sierra-internal-ai-codex-61c5909c",
+      "kind": "blog",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published": "2026-12-04T00:00:00+00:00",
+      "updated": "2026-12-04T00:00:00+00:00",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "p-title-reviewbench-m-evaluating-repositor",
+      "kind": "paper",
+      "title": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://arxiv.org/abs/2612.07307",
+      "published": "2026-12-04",
+      "updated": "2026-12-07T08:38:52.554165",
+      "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present ReviewBench-M, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability. In offline containers without later Git history, agents edit code to address the review. Patches that compile and pass existing tests are graded by three LLM judges from distinct model families (given downstream callers and the human merged fix to check completeness while allowing alternative designs) and static complexity and duplication checks. Across 13 models (1,300 runs), 90.1% of patches compile and keep existing tests passing. Yet keeping tests green does not resolve the review: 51.9% of test-passing patches fail maintainability review due to partial migrations, thin wrappers, or silent bugs on untested paths. Only 43.3% of runs earn unanimous three-judge approval, led by Claude Fable 5.2 (72%) and GPT-6.1 Terra (71%), while open-weight Kimi-K3 hits 40% and models keeping tests green on over 95% of tasks score as low as 26%.",
+      "source": "openalex",
+      "group_ids": [
+        "msra"
+      ],
+      "member_ids": [
+        "furu-wei"
+      ],
+      "member_names": [
+        "Furu Wei"
+      ],
+      "authors": [
+        "Peiyang Liu",
+        "Liang Wang",
+        "Nan Yang",
+        "Furu Wei",
+        "Xi Wang",
+        "Wei Ye"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.07307",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "openalex"
+      ]
+    },
+    {
+      "work_id": "blog-could-ai-be-used-predict-pregnancy-compl-75603363",
+      "kind": "blog",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "published": "2026-12-03T22:00:00+00:00",
+      "updated": "2026-12-03T22:00:00+00:00",
+      "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+      "source": "blog",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "blog_label": "MIT News · AI",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-seeing-future-with-enterprise-ai-kalyan--7b2744e8",
+      "kind": "blog",
+      "title": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "published": "2026-12-03T21:35:00+00:00",
+      "updated": "2026-12-03T21:35:00+00:00",
+      "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+      "source": "blog",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "blog_label": "MIT News · AI",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.06391",
+      "kind": "paper",
+      "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+      "url": "https://arxiv.org/abs/2612.06391",
+      "published": "2026-12-03T18:59:00+00:00",
+      "updated": "2026-12-03T18:59:00+00:00",
+      "summary": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment transfer. On a real Franka arm, a single model trained on random task-agnostic calibration data enables zero-shot execution of generated video plans across diverse manipulation tasks, including language-conditioned object pickup in clutter. Videos are available at https://dola-ssl.github.io",
+      "source": "arxiv",
+      "group_ids": [
+        "meta-fair"
+      ],
+      "member_ids": [
+        "yann-lecun"
+      ],
+      "member_names": [
+        "Yann LeCun"
+      ],
+      "authors": [
+        "Zichen Jeff Cui",
+        "Gaoyue Zhou",
+        "Pierrick Rugery",
+        "Hengkai Pan",
+        "Bowen Tan",
+        "Yann LeCun",
+        "Lerrel Pinto"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "2612.06391",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.06391v1",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "openalex",
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "blog-google-ai-updates-november-2026-f08070b6",
+      "kind": "blog",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "published": "2026-12-03T17:00:00+00:00",
+      "updated": "2026-12-03T17:00:00+00:00",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "source": "blog",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/google-deepmind/rss/",
+      "blog_label": "Google DeepMind Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-intuit-51f49b05",
+      "kind": "blog",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "published": "2026-12-03T14:00:00+00:00",
+      "updated": "2026-12-03T14:00:00+00:00",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-how-we-measure-alignment-857f59ac",
+      "kind": "blog",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published": "2026-12-03T12:00:00+00:00",
+      "updated": "2026-12-03T12:00:00+00:00",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-fcs2-db6700ff",
+      "kind": "blog",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "published": "2026-12-03T09:00:00+00:00",
+      "updated": "2026-12-03T09:00:00+00:00",
+      "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better than the authors’ own code. … The 48 public tasks, grouped by domain: from databases, MLSys and HPC to cryptography, security and robotics. An agent has five hours on each task. While it works, a judge scores its patches on development workl",
+      "source": "blog",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "blog_label": "BAIR Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-pillsbury-42f8e9e4",
+      "kind": "blog",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "published": "2026-12-03T08:00:00+00:00",
+      "updated": "2026-12-03T08:00:00+00:00",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-the-demand-for-frontier-intelligence-ea53c9f4",
+      "kind": "blog",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-02T20:00:00+00:00",
+      "updated": "2026-12-02T20:00:00+00:00",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-leave-a-nest-00b6a46f",
+      "kind": "blog",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-02T20:00:00+00:00",
+      "updated": "2026-12-02T20:00:00+00:00",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-peel-78fb25d4",
+      "kind": "blog",
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "published": "2026-12-02T09:00:00+00:00",
+      "updated": "2026-12-02T09:00:00+00:00",
+      "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich, force-sensitive dynamics and defined by implicit success criteria. In these domains, the notion of “success” is continuous and highly subjective (e.g. smoothness of motion, aesthetics of peel). The difficulty of collecting high-quality demonstration data and explici",
+      "source": "blog",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "blog_label": "BAIR Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-joint-statement-post-quantum-cryptograph-9e80285a",
+      "kind": "blog",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T08:00:00+00:00",
+      "updated": "2026-12-02T08:00:00+00:00",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-expanding-our-salesforce-partnership-f6ff7d24",
+      "kind": "blog",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published": "2026-12-02T01:05:00+00:00",
+      "updated": "2026-12-02T01:05:00+00:00",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-godaddy-709ce87e",
+      "kind": "blog",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "published": "2026-12-02T00:00:00+00:00",
+      "updated": "2026-12-02T00:00:00+00:00",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-momentic-c610405c",
+      "kind": "blog",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "published": "2026-12-02T00:00:00+00:00",
+      "updated": "2026-12-02T00:00:00+00:00",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-bringing-dots-to-more-people-in-chatgpt-4e733ef1",
+      "kind": "blog",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "2026-12-02T00:00:00+00:00",
+      "updated": "2026-12-02T00:00:00+00:00",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.03329",
+      "kind": "paper",
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "url": "https://arxiv.org/abs/2612.03329",
+      "published": "2026-12-02",
+      "updated": "2026-12-05T11:01:43.913822",
+      "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a breakthrough, because the field lacks trustworthy verification of progress. Benchmarks for AI-driven ML research have proliferated, but many are built automatically or by crowdsourcing, with limited involvement and validation by domain experts, and recent audits report issues in many of them. We introduce FantasticML, an expert-verified benchmark at the active frontier of ML research, with 48 tasks whose questions are among the most significant and active across its subfields in 2026. Each task re-establishes the frontier of its field by reproducing the competing methods up to the current state of the art. Its environment tests generalization and transfer, lets an agent change anything the question concerns and withstands reward hacking. At least two experts from the relevant field are deeply involved in every aspect of each task, holding it to the field's own standards. We also propose the first scoring rule that models how a research field actually progresses without heuristic anchors. Our results show that frontier LLMs develop methods that outperform the human state of the art on nearly every task. Expert review finds some non-trivial improvements and a few new mechanisms. Most methods, however, show breadth more than depth, exploiting existing techniques without diagnosing why existing methods fall short. All tasks still leave ample headroom above these methods, and we will maintain FantasticML as an open, living benchmark that tracks progress on each research question. To facilitate more efficient model development, we also develop FanML-Alchemy, a lightweight question-answering dataset that predicts a model's performance without agent runs.",
+      "source": "openalex",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [
+        "pieter-abbeel"
+      ],
+      "member_names": [
+        "Pieter Abbeel"
+      ],
+      "authors": [
+        "Bohan Lyu",
+        "Hengyu Fu",
+        "Zhifei Li",
+        "Siqiao Huang",
+        "Jiaru Zhang",
+        "Fang Wu",
+        "Wenduo Cheng",
+        "Wenkun He",
+        "Zichen Wang",
+        "Ji Xie",
+        "Shuaike Shen",
+        "Bingda Tang",
+        "Qixin Xu",
+        "Haozhe Jiang",
+        "Zixuan Wang",
+        "Xingyu Dang",
+        "Jingxu Xie",
+        "Zhining Zhang",
+        "Yucheng Yang",
+        "Haixu Wu",
+        "Kazusato Oko",
+        "Gan Luo",
+        "Ruogu Chen",
+        "Ming Liu",
+        "Jayden Teoh",
+        "Kunjun Li",
+        "Zirui Wang",
+        "Zeyun Deng",
+        "Benhao Huang",
+        "Sumanth Varambally",
+        "Salva Rühling Cachay",
+        "Kun Wang",
+        "Hantao Lou",
+        "Yihan Geng",
+        "Hermann Kumbong",
+        "Yichuan Wang",
+        "Wenhao Chai",
+        "Xingyang Li",
+        "Runhan Huang",
+        "Xiangcheng Zhang",
+        "Yanay Rosen",
+        "Xinyue Ai",
+        "Zeyuan Hu",
+        "Evan Trop",
+        "Fan Nie",
+        "Haotian Ye",
+        "Yiran Zhang",
+        "Rushi Qiang",
+        "Yunjia He",
+        "Xinghan Li",
+        "Yuetai Li",
+        "Xinyang Han",
+        "Chengshuai Shi",
+        "Yadi Cao",
+        "Ruqi Zhang",
+        "Ziran Wang",
+        "Chao Beyond Zhou",
+        "Rose Yu",
+        "Serina Chang",
+        "Max Simchowitz",
+        "Louis‐Philippe Morency",
+        "Jian Ma",
+        "Yilun Du",
+        "Kannan Ramchandran",
+        "Trevor Darrell",
+        "Pieter Abbeel",
+        "Jason D. Lee",
+        "Jose Blanchet",
+        "Jure Leskovec",
+        "Ravi Netravali",
+        "Tri Dao",
+        "Danqi Chen",
+        "Jiantao Jiao",
+        "Ion Gabriel Stoica",
+        "Dawn Song"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "10.48550/arxiv.2612.03329",
+      "arxiv_id": "2612.03329",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.03329",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "openalex",
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "2612.04362",
+      "kind": "paper",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "url": "https://arxiv.org/abs/2612.04362",
+      "published": "2026-12-02",
+      "updated": "2026-12-07T08:38:52.554165",
+      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+      "source": "openalex",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [
+        "pieter-abbeel"
+      ],
+      "member_names": [
+        "Pieter Abbeel"
+      ],
+      "authors": [
+        "Chengyang Li",
+        "Bai Xu",
+        "Chi Su",
+        "Anqi Li",
+        "Haowen Sun",
+        "Kui Wu",
+        "Lin Li",
+        "Yiming Shi",
+        "Jinshan Ren",
+        "Fengrui Tian",
+        "Chenhao Li",
+        "Maximilian Schmitz",
+        "Zhiyang Dou",
+        "Zhen Wu",
+        "Zihan Wang",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Yuxin Chen",
+        "Thomas Tian",
+        "Boris Ivanovic",
+        "Yi Ru Wang",
+        "Kolento Hou",
+        "Yuxuan Kuang",
+        "Xiangtong Yao",
+        "Xie Yi",
+        "Jiahui Lei",
+        "Wentao Zhu",
+        "Yizhou Wang",
+        "Yueqi Duan",
+        "Mingsheng Long",
+        "Mingyu Ding",
+        "Alois C. Knoll",
+        "Jan Peters",
+        "Danica Kragić",
+        "Aude Billard",
+        "Robert Katzschmann",
+        "Dhruv Shah",
+        "Wojciech Matusik",
+        "Marco Pavone",
+        "Abhishek Gupta",
+        "Dieter Fox",
+        "Masayoshi Tomizuka",
+        "Ken Goldberg",
+        "Jitendra Malik",
+        "Zhaoshuo Li",
+        "C. Karen Liu",
+        "Jiajun Wu",
+        "Jianfei Yang",
+        "Shuran Song",
+        "Linxi \"Jim\" Fan",
+        "Ming-Yu Liu",
+        "Pieter Abbeel",
+        "Jialong Wu",
+        "Fangfu Liu",
+        "Jiangran Lyu"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "10.48550/arxiv.2612.04362",
+      "arxiv_id": "2612.04362",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.04362",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "openalex",
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "2612.03534",
+      "kind": "paper",
+      "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
+      "url": "https://arxiv.org/abs/2612.03534",
+      "published": "2026-12-02",
+      "updated": "2026-12-07T08:38:52.554165",
+      "summary": "Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames. We present LongContextVLA, a VLA model that reasons over hundreds of past images while maintaining real-time inference speed. Built on Qwen3.5-4B, LongContextVLA combines dense visual history with reasoning supervision that explicitly teaches the policy to interpret past events before generating actions. To reduce inference latency, we reuse cached visual features and model states, decode reasoning in parallel, and predict action tokens in groups. In real-robot shell-game and drawer put-away tasks, LongContextVLA generalizes to unseen shuffle sequences and drawer configurations, achieving an average success rate of 74.4%, compared with 44.4% for the strongest competing baseline. Ablation experiments show a 23.3-percentage-point improvement over training with subtask supervision alone. Separate latency evaluations measure inference times of 381 ms at 258k visual tokens (3.6k images) and 824 ms at one million tokens (13.9k images) on a single H100 GPU. Finally, we show that the memory context can support visual prompting, allowing the robot to infer sorting rules directly from human demonstration videos. Together, our results show that VLAs can reason over long, dense visual histories while maintaining real-time inference speed. Our project website is here: https://jwbkim.github.io/longcontextvla/",
+      "source": "openalex",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "member_ids": [
+        "chelsea-finn"
+      ],
+      "member_names": [
+        "Chelsea Finn"
+      ],
+      "authors": [
+        "Ji Woong Kim",
+        "Ke Wang",
+        "Ajay Sridhar",
+        "Aneesh Muppidi",
+        "Marcel Torne",
+        "Chelsea Finn"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "10.48550/arxiv.2612.03534",
+      "arxiv_id": "2612.03534",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.03534",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "openalex",
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "blog-children-ai-and-chatbots-1201-bb6616fe",
+      "kind": "blog",
+      "title": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "published": "2026-12-01T22:00:00+00:00",
+      "updated": "2026-12-01T22:00:00+00:00",
+      "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "source": "blog",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "blog_label": "MIT News · AI",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-new-form-memory-helps-robots-learn-compl-c4f05cc4",
+      "kind": "blog",
+      "title": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "published": "2026-12-01T21:35:00+00:00",
+      "updated": "2026-12-01T21:35:00+00:00",
+      "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "source": "blog",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "blog_label": "MIT News · AI",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-cellgemma-26c910fb",
+      "kind": "blog",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "published": "2026-12-01T17:00:00+00:00",
+      "updated": "2026-12-01T17:00:00+00:00",
+      "summary": "CellGemma",
+      "source": "blog",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/google-deepmind/rss/",
+      "blog_label": "Google DeepMind Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-openai-aws-reinvent-2026-77bd7fb8",
+      "kind": "blog",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-01T16:30:00+00:00",
+      "updated": "2026-12-01T16:30:00+00:00",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.02061",
+      "kind": "paper",
+      "title": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+      "url": "https://arxiv.org/abs/2612.02061",
+      "published": "2026-12-01",
+      "updated": "2026-12-06T13:09:03.798945",
+      "summary": "Modern large language models (LLMs) are pretrained largely on data curated from the internet. Because of the web's vast scale, pretraining relies on inexpensive curation: heuristic rules and classifiers to extract text from HTML and filter documents. We introduce Generative Curation with LLMs (GC-LLM), which replaces both stages with an LLM and a natural language specification of useful training data. The LLM follows the spec to transform raw HTML into training text or discard unsuitable documents. On a fixed pool of Common Crawl data, GC-LLM yields 13.5 times as many training tokens as DCLM and 1.3 times as many as Nemotron-CC. Across models with 157M, 1B, and 2.9B parameters and two LM evaluation suites, models pretrained on these tokens achieve lower bits per byte (bpb) than both baselines by up to 12.9%. To make this approach practical at web scale, we distill GC-LLM into a fast cascade comprising FastText, a 26M-param transformer, and a 68M-param BERT model, which we call Generative Curation with Cascade (GC-Cascade). GC-Cascade agrees with the LLM curator on 94.6% of filtering decisions and further reduces best observed bpb by 5.3-9.1% on 1B and 2.9B models. We use this cascade to construct Atlantic-CC, a 17.1T-token dataset, and release code and models to reproduce our data.",
+      "source": "openalex",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "member_ids": [
+        "percy-liang"
+      ],
+      "member_names": [
+        "Percy Liang"
+      ],
+      "authors": [
+        "Michael J. Ryan",
+        "William A. Held",
+        "Suhas Kotha",
+        "Yejin Choi",
+        "Diyi Yang",
+        "Percy Liang"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "10.48550/arxiv.2612.02061",
+      "arxiv_id": "2612.02061",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.02061",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-08",
+      "sources": [
+        "openalex",
+        "arxiv"
+      ]
+    }
+  ],
+  "source_stats": {
+    "openalex": 6,
+    "arxiv": 9,
+    "blog": 27
+  },
+  "kind_stats": {
+    "blog": 27,
+    "paper": 10
+  }
+}

@@ -9988,7 +9988,91 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-12-07.json"
+    },
+    "blog-kaggle-ai-evaluation-intensive-course-ja-618f6f1b": {
+      "work_id": "blog-kaggle-ai-evaluation-intensive-course-ja-618f6f1b",
+      "kind": "blog",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "date": "2026-12-08",
+      "published": "2026-12-07T18:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-08.json"
+    },
+    "blog-demis-hassabis-what-does-it-mean-be-scie-67178669": {
+      "work_id": "blog-demis-hassabis-what-does-it-mean-be-scie-67178669",
+      "kind": "blog",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "date": "2026-12-08",
+      "published": "2026-12-07T14:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-08.json"
+    },
+    "2612.10550": {
+      "work_id": "2612.10550",
+      "kind": "paper",
+      "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+      "date": "2026-12-08",
+      "published": "2026-12-07T07:52:36+00:00",
+      "arxiv_id": "2612.10550",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-08.json"
+    },
+    "2612.09537": {
+      "work_id": "2612.09537",
+      "kind": "paper",
+      "title": "Self-Cleaning Diffusion Models",
+      "date": "2026-12-08",
+      "published": "2026-12-06T09:09:03+00:00",
+      "arxiv_id": "2612.09537",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-08.json"
+    },
+    "2612.09497": {
+      "work_id": "2612.09497",
+      "kind": "paper",
+      "title": "EXPO2: Performant Expressive Policy RL That Works Out of the Box",
+      "date": "2026-12-08",
+      "published": "2026-12-06T08:10:44+00:00",
+      "arxiv_id": "2612.09497",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-08.json"
+    },
+    "p-title-reviewbench-m-evaluating-repositor": {
+      "work_id": "p-title-reviewbench-m-evaluating-repositor",
+      "kind": "paper",
+      "title": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "date": "2026-12-08",
+      "published": "2026-12-04",
+      "arxiv_id": "",
+      "group_ids": [
+        "msra"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "path": "works/works-2026-12-08.json"
     }
   },
-  "last_updated": "2026-12-07T08:23:05.633506+00:00"
+  "last_updated": "2026-12-08T11:01:44.088990+00:00"
 }
