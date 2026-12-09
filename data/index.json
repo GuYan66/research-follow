@@ -10072,7 +10072,175 @@
       "venue": "arXiv",
       "citation_count": 0,
       "path": "works/works-2026-12-08.json"
+    },
+    "blog-data-centers-can-produce-pollution-detec-c1fab48f": {
+      "work_id": "blog-data-centers-can-produce-pollution-detec-c1fab48f",
+      "kind": "blog",
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "date": "2026-12-09",
+      "published": "2026-12-09T19:20:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "blog-google-quantum-computer-mit-acaaa245": {
+      "work_id": "blog-google-quantum-computer-mit-acaaa245",
+      "kind": "blog",
+      "title": "Bringing a Google quantum computer to MIT’s campus",
+      "date": "2026-12-09",
+      "published": "2026-12-09T11:30:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-research"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "blog-better-way-to-identify-unknown-molecules-c44af8ab": {
+      "work_id": "blog-better-way-to-identify-unknown-molecules-c44af8ab",
+      "kind": "blog",
+      "title": "A better way to identify unknown molecules",
+      "date": "2026-12-09",
+      "published": "2026-12-09T10:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "blog-designing-deep-learning-models-require-l-1d1b0874": {
+      "work_id": "blog-designing-deep-learning-models-require-l-1d1b0874",
+      "kind": "blog",
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "date": "2026-12-09",
+      "published": "2026-12-09T05:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "blog-mit-hosts-first-annual-gathering-leinweb-9eeb4a88": {
+      "work_id": "blog-mit-hosts-first-annual-gathering-leinweb-9eeb4a88",
+      "kind": "blog",
+      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "date": "2026-12-09",
+      "published": "2026-12-08T21:50:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "blog-vulnerability-response-with-ai-5af51951": {
+      "work_id": "blog-vulnerability-response-with-ai-5af51951",
+      "kind": "blog",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "date": "2026-12-09",
+      "published": "2026-12-08T18:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "blog-nano-banana-3-gemini-app-3c05ea60": {
+      "work_id": "blog-nano-banana-3-gemini-app-3c05ea60",
+      "kind": "blog",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "date": "2026-12-09",
+      "published": "2026-12-08T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "blog-perplexity-builds-and-secures-codex-78cf7083": {
+      "work_id": "blog-perplexity-builds-and-secures-codex-78cf7083",
+      "kind": "blog",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "date": "2026-12-09",
+      "published": "2026-12-08T08:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "blog-millennium-expands-openai-access-7fcd72b6": {
+      "work_id": "blog-millennium-expands-openai-access-7fcd72b6",
+      "kind": "blog",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "date": "2026-12-09",
+      "published": "2026-12-08T05:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "doi-10-25740-xz811gf4412": {
+      "work_id": "doi-10-25740-xz811gf4412",
+      "kind": "paper",
+      "title": "Adapting foundation models for robotic manipulation",
+      "date": "2026-12-09",
+      "published": "2026-12-07",
+      "arxiv_id": "",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "Stanford Digital Repository",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "doi-10-25740-xm615xz3784": {
+      "work_id": "doi-10-25740-xm615xz3784",
+      "kind": "paper",
+      "title": "Leveraging structure in data for efficient language model data mixing",
+      "date": "2026-12-09",
+      "published": "2026-12-07",
+      "arxiv_id": "",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "Stanford Digital Repository",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
+    },
+    "2612.07307": {
+      "work_id": "2612.07307",
+      "kind": "paper",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "date": "2026-12-09",
+      "published": "2026-12-04",
+      "arxiv_id": "2612.07307",
+      "group_ids": [
+        "msra"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "path": "works/works-2026-12-09.json"
     }
   },
-  "last_updated": "2026-12-08T11:01:44.088990+00:00"
+  "last_updated": "2026-12-09T11:33:40.817038+00:00"
 }
