@@ -10240,7 +10240,232 @@
       "venue": "arXiv",
       "citation_count": 0,
       "path": "works/works-2026-12-09.json"
+    },
+    "blog-honoring-human-rights-defenders-66d8e4b0": {
+      "work_id": "blog-honoring-human-rights-defenders-66d8e4b0",
+      "kind": "blog",
+      "title": "Honoring human rights defenders",
+      "date": "2026-12-10",
+      "published": "2026-12-10T14:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-reasoning-system-guides-llms-choose-best-8f28c574": {
+      "work_id": "blog-reasoning-system-guides-llms-choose-best-8f28c574",
+      "kind": "blog",
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "date": "2026-12-10",
+      "published": "2026-12-10T05:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-ai-planet-accelerator-demo-day-2026-f85b10cf": {
+      "work_id": "blog-ai-planet-accelerator-demo-day-2026-f85b10cf",
+      "kind": "blog",
+      "title": "These organizations are applying AI to climate and nature solutions",
+      "date": "2026-12-10",
+      "published": "2026-12-10T02:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-safety-nudges-supporting-user-judgment-i-2a966ca7": {
+      "work_id": "blog-safety-nudges-supporting-user-judgment-i-2a966ca7",
+      "kind": "blog",
+      "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+      "date": "2026-12-10",
+      "published": "2026-12-10T00:07:59+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "cmu-ml"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-google-ai-ultra-eligible-coding-agents-6632e994": {
+      "work_id": "blog-google-ai-ultra-eligible-coding-agents-6632e994",
+      "kind": "blog",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "date": "2026-12-10",
+      "published": "2026-12-09T22:30:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-tackling-biggest-challenges-with-interdi-d5067d92": {
+      "work_id": "blog-tackling-biggest-challenges-with-interdi-d5067d92",
+      "kind": "blog",
+      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+      "date": "2026-12-10",
+      "published": "2026-12-09T22:15:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "2612.15445": {
+      "work_id": "2612.15445",
+      "kind": "paper",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "date": "2026-12-10",
+      "published": "2026-12-09T18:40:59+00:00",
+      "arxiv_id": "2612.15445",
+      "group_ids": [
+        "cmu-ml"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-violence-interventions-in-chatgpt-d70fbcbc": {
+      "work_id": "blog-violence-interventions-in-chatgpt-d70fbcbc",
+      "kind": "blog",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "date": "2026-12-10",
+      "published": "2026-12-09T18:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-cancer-research-uk-fellowship-6b263c0d": {
+      "work_id": "blog-cancer-research-uk-fellowship-6b263c0d",
+      "kind": "blog",
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "date": "2026-12-10",
+      "published": "2026-12-09T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind",
+        "google-research"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-policy-compass-south-africa-ai-research-ea527df8": {
+      "work_id": "blog-policy-compass-south-africa-ai-research-ea527df8",
+      "kind": "blog",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "date": "2026-12-10",
+      "published": "2026-12-09T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-research"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-ai-sensor-can-tell-when-someone-takes-an-94951823": {
+      "work_id": "blog-ai-sensor-can-tell-when-someone-takes-an-94951823",
+      "kind": "blog",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "date": "2026-12-10",
+      "published": "2026-12-09T16:25:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-mazda-openai-automotive-design-astra-a83b589b": {
+      "work_id": "blog-mazda-openai-automotive-design-astra-a83b589b",
+      "kind": "blog",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "date": "2026-12-10",
+      "published": "2026-12-09T16:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-mit-site-google-quantum-computer-new-qua-76248098": {
+      "work_id": "blog-mit-site-google-quantum-computer-new-qua-76248098",
+      "kind": "blog",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "date": "2026-12-10",
+      "published": "2026-12-09T11:30:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "blog-how-much-water-and-electricity-does-ai-u-f1b4585c": {
+      "work_id": "blog-how-much-water-and-electricity-does-ai-u-f1b4585c",
+      "kind": "blog",
+      "title": "How much water and electricity does AI use?",
+      "date": "2026-12-10",
+      "published": "2026-12-09T09:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "2612.13865": {
+      "work_id": "2612.13865",
+      "kind": "paper",
+      "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+      "date": "2026-12-10",
+      "published": "2026-12-08T19:03:52+00:00",
+      "arxiv_id": "2612.13865",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
+    },
+    "2612.13857": {
+      "work_id": "2612.13857",
+      "kind": "paper",
+      "title": "EgoExoWM: Agent-Environment Factorization for World Models",
+      "date": "2026-12-10",
+      "published": "2026-12-08T19:01:37+00:00",
+      "arxiv_id": "2612.13857",
+      "group_ids": [
+        "meta-fair"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "path": "works/works-2026-12-10.json"
     }
   },
-  "last_updated": "2026-12-09T11:33:40.817038+00:00"
+  "last_updated": "2026-12-10T14:34:18.917265+00:00"
 }
