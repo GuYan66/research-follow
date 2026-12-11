@@ -10465,7 +10465,77 @@
       "venue": "arXiv",
       "citation_count": 0,
       "path": "works/works-2026-12-10.json"
+    },
+    "blog-research-shaping-the-future-of-ai-micros-0978d213": {
+      "work_id": "blog-research-shaping-the-future-of-ai-micros-0978d213",
+      "kind": "blog",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "date": "2026-12-11",
+      "published": "2026-12-11T02:00:19+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "microsoft-research"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-11.json"
+    },
+    "blog-investing-in-san-francisco-housing-b78c97f8": {
+      "work_id": "blog-investing-in-san-francisco-housing-b78c97f8",
+      "kind": "blog",
+      "title": "Investing in San Francisco",
+      "date": "2026-12-11",
+      "published": "2026-12-10T15:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-11.json"
+    },
+    "blog-au-privacy-information-ce5a7311": {
+      "work_id": "blog-au-privacy-information-ce5a7311",
+      "kind": "blog",
+      "title": "Additional privacy information for Australian users",
+      "date": "2026-12-11",
+      "published": "2026-12-10T12:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-11.json"
+    },
+    "blog-reconstructing-molecular-structures-with-2a026a58": {
+      "work_id": "blog-reconstructing-molecular-structures-with-2a026a58",
+      "kind": "blog",
+      "title": "Reconstructing molecular structures with AI",
+      "date": "2026-12-11",
+      "published": "2026-12-10T08:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-11.json"
+    },
+    "2612.16126": {
+      "work_id": "2612.16126",
+      "kind": "paper",
+      "title": "Live Imitation: Robot Learning in Minutes",
+      "date": "2026-12-11",
+      "published": "2026-12-10T04:54:16+00:00",
+      "arxiv_id": "2612.16126",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "path": "works/works-2026-12-11.json"
     }
   },
-  "last_updated": "2026-12-10T14:34:18.917265+00:00"
+  "last_updated": "2026-12-11T15:15:46.514254+00:00"
 }
