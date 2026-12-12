@@ -10535,7 +10535,35 @@
       "venue": "arXiv",
       "citation_count": 0,
       "path": "works/works-2026-12-11.json"
+    },
+    "blog-introducing-gpt-6-3-astra-fa61b62c": {
+      "work_id": "blog-introducing-gpt-6-3-astra-fa61b62c",
+      "kind": "blog",
+      "title": "Introducing GPT‑6.3 Astra",
+      "date": "2026-12-12",
+      "published": "2026-12-11T19:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-12.json"
+    },
+    "blog-mozilla-firefox-security-db16fd4a": {
+      "work_id": "blog-mozilla-firefox-security-db16fd4a",
+      "kind": "blog",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026-12-12",
+      "published": "2026-12-11T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-12.json"
     }
   },
-  "last_updated": "2026-12-11T15:15:46.514254+00:00"
+  "last_updated": "2026-12-12T14:54:28.118313+00:00"
 }
