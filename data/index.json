@@ -10563,7 +10563,63 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-12-12.json"
+    },
+    "2612.17731": {
+      "work_id": "2612.17731",
+      "kind": "paper",
+      "title": "Disentanglement from Nonlinear Task Sparsity",
+      "date": "2026-12-14",
+      "published": "2026-12-10T22:07:43+00:00",
+      "arxiv_id": "2612.17731",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "path": "works/works-2026-12-14.json"
+    },
+    "2612.13801": {
+      "work_id": "2612.13801",
+      "kind": "paper",
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "date": "2026-12-14",
+      "published": "2026-12-08T16:46:40+00:00",
+      "arxiv_id": "2612.13801",
+      "group_ids": [
+        "minimax"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-14.json"
+    },
+    "2612.11710": {
+      "work_id": "2612.11710",
+      "kind": "paper",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "date": "2026-12-14",
+      "published": "2026-12-07T18:59:22+00:00",
+      "arxiv_id": "2612.11710",
+      "group_ids": [
+        "cmu-ml"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-14.json"
+    },
+    "2612.11484": {
+      "work_id": "2612.11484",
+      "kind": "paper",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "date": "2026-12-14",
+      "published": "2026-12-07T16:59:01+00:00",
+      "arxiv_id": "2612.11484",
+      "group_ids": [
+        "minimax"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-14.json"
     }
   },
-  "last_updated": "2026-12-13T13:34:03.320799+00:00"
+  "last_updated": "2026-12-14T14:19:03.326876+00:00"
 }
