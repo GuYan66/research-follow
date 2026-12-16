@@ -10956,7 +10956,63 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-12-15.json"
+    },
+    "blog-deutsche-telekom-iaw-08b7d876": {
+      "work_id": "blog-deutsche-telekom-iaw-08b7d876",
+      "kind": "blog",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "date": "2026-12-16",
+      "published": "2026-12-16T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-16.json"
+    },
+    "2612.24999": {
+      "work_id": "2612.24999",
+      "kind": "paper",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "date": "2026-12-16",
+      "published": "2026-12-15T18:01:01+00:00",
+      "arxiv_id": "2612.24999",
+      "group_ids": [
+        "sjtu-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-16.json"
+    },
+    "2612.24279": {
+      "work_id": "2612.24279",
+      "kind": "paper",
+      "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+      "date": "2026-12-16",
+      "published": "2026-12-15T11:34:58+00:00",
+      "arxiv_id": "2612.24279",
+      "group_ids": [
+        "tsinghua-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-16.json"
+    },
+    "p-title-semi-privileged-critics-for-real-w": {
+      "work_id": "p-title-semi-privileged-critics-for-real-w",
+      "kind": "paper",
+      "title": "Semi-Privileged Critics for Real-World RL",
+      "date": "2026-12-16",
+      "published": "2026-12-14",
+      "arxiv_id": "",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "path": "works/works-2026-12-16.json"
     }
   },
-  "last_updated": "2026-12-15T19:36:50.051918+00:00"
+  "last_updated": "2026-12-16T12:12:57.775718+00:00"
 }
