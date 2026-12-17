@@ -11012,7 +11012,77 @@
       "venue": "arXiv",
       "citation_count": 0,
       "path": "works/works-2026-12-16.json"
+    },
+    "blog-google-earth-ai-outbreak-resilience-f37d9fa2": {
+      "work_id": "blog-google-earth-ai-outbreak-resilience-f37d9fa2",
+      "kind": "blog",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "date": "2026-12-17",
+      "published": "2026-12-16T18:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-research"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-17.json"
+    },
+    "blog-brex-daybreak-security-reviews-845d810e": {
+      "work_id": "blog-brex-daybreak-security-reviews-845d810e",
+      "kind": "blog",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "date": "2026-12-17",
+      "published": "2026-12-16T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-17.json"
+    },
+    "2612.25288": {
+      "work_id": "2612.25288",
+      "kind": "paper",
+      "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+      "date": "2026-12-17",
+      "published": "2026-12-15T18:59:55+00:00",
+      "arxiv_id": "2612.25288",
+      "group_ids": [
+        "cmu-ml"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-17.json"
+    },
+    "2612.25280": {
+      "work_id": "2612.25280",
+      "kind": "paper",
+      "title": "Zero Entropy Speculative Decoding",
+      "date": "2026-12-17",
+      "published": "2026-12-15T16:30:56+00:00",
+      "arxiv_id": "2612.25280",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-17.json"
+    },
+    "2612.23433": {
+      "work_id": "2612.23433",
+      "kind": "paper",
+      "title": "Semi-Privileged Critics for Real-World RL",
+      "date": "2026-12-17",
+      "published": "2026-12-14T23:15:50+00:00",
+      "arxiv_id": "2612.23433",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "path": "works/works-2026-12-17.json"
     }
   },
-  "last_updated": "2026-12-16T12:12:57.775718+00:00"
+  "last_updated": "2026-12-17T05:59:48.163510+00:00"
 }

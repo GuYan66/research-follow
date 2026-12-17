@@ -1,0 +1,1253 @@
+{
+  "date": "2026-12-17",
+  "groups": [
+    "openai",
+    "google-deepmind",
+    "google-research",
+    "anthropic",
+    "meta-fair",
+    "microsoft-research",
+    "berkeley-bair",
+    "stanford-ai",
+    "mit-csail",
+    "cmu-ml",
+    "deepseek",
+    "zhipu-ai",
+    "moonshot-ai",
+    "bytedance-seed",
+    "alibaba-qwen",
+    "minimax",
+    "stepfun",
+    "tsinghua-ai",
+    "pku-ai",
+    "shanghai-ai-lab",
+    "sjtu-ai",
+    "msra"
+  ],
+  "window_days": 7,
+  "works": [
+    {
+      "work_id": "blog-google-earth-ai-outbreak-resilience-f37d9fa2",
+      "kind": "blog",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "published": "2026-12-16T18:00:00+00:00",
+      "updated": "2026-12-16T18:00:00+00:00",
+      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+      "source": "blog",
+      "group_ids": [
+        "google-research"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/research/rss/",
+      "blog_label": "Google Research Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-deutsche-telekom-iaw-08b7d876",
+      "kind": "blog",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "2026-12-16T00:00:00+00:00",
+      "updated": "2026-12-16T00:00:00+00:00",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-brex-daybreak-security-reviews-845d810e",
+      "kind": "blog",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published": "2026-12-16T00:00:00+00:00",
+      "updated": "2026-12-16T00:00:00+00:00",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.25288",
+      "kind": "paper",
+      "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+      "url": "https://arxiv.org/abs/2612.25288",
+      "published": "2026-12-15T18:59:55+00:00",
+      "updated": "2026-12-15T18:59:55+00:00",
+      "summary": "Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging. Existing motion controls such as 3D bounding boxes do not specify the relative motion of articulated parts, while direct video editing can alter motion and scene content that should remain unchanged or simply fail to perform the edit. We present a method that represents the scene and motion as an executable 3D program and retains it across edits. Given a scene photograph, an actor image, and a motion description, a vision tool-aided LLM agent constructs the scene and authors the actor's articulated motion. A video model synthesizes the final video from a render of the program and a scene reference. Subsequent instructions revise the same program before rendering the video again, enabling localized changes to the underlying motion. To help the agent write motions with appropriate contact and timing, we retrieve procedural motion code as in-context examples, which the agent adapts to the actor and scene. To evaluate our method, we present ComplexMotionIndoors, a new benchmark for scene-based motion generation and successive editing with diverse articulated subjects. In a user study, our method improves generation prompt following from 81.9% to 91.5% and edit success from 21.0% to 78.1% over direct video generation and editing, while better preserving unaffected video content. Compared with bounding-box control and neural motion authoring, our method achieves substantially higher geometric control adherence and motion naturalness, respectively.",
+      "source": "arxiv",
+      "group_ids": [
+        "cmu-ml"
+      ],
+      "member_ids": [
+        "ruslan-salakhutdinov"
+      ],
+      "member_names": [
+        "Ruslan Salakhutdinov"
+      ],
+      "authors": [
+        "Maxwell Jones",
+        "Ashley Hu",
+        "Ruslan Salakhutdinov",
+        "Jun-Yan Zhu",
+        "Fabian Caba Heilbron",
+        "Josef Sivic",
+        "Cusuh Ham",
+        "Bryan Russell"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "2612.25288",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.25288v1",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "blog-dynamic-weird-machine-programming-ae7112b5",
+      "kind": "blog",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published": "2026-12-15T18:00:00+00:00",
+      "updated": "2026-12-15T18:00:00+00:00",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-the-judgement-bubble-26a37d0c",
+      "kind": "blog",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "published": "2026-12-15T18:00:00+00:00",
+      "updated": "2026-12-15T18:00:00+00:00",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-lyria-4-c5c5d704",
+      "kind": "blog",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "published": "2026-12-15T18:00:00+00:00",
+      "updated": "2026-12-15T18:00:00+00:00",
+      "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
+      "source": "blog",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/google-deepmind/rss/",
+      "blog_label": "Google DeepMind Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-introducing-lyria-4-37a92268",
+      "kind": "blog",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "published": "2026-12-15T18:00:00+00:00",
+      "updated": "2026-12-15T18:00:00+00:00",
+      "summary": "Text \"Google Flow Music x Lyria 4\" next to a fast forward icon, all over a colorful blotted background",
+      "source": "blog",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/google-deepmind/rss/",
+      "blog_label": "Google DeepMind Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-first-research-projects-selected-repliqa-e79aa7cc",
+      "kind": "blog",
+      "title": "Announcing the first research projects selected for REPLIQA",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "published": "2026-12-15T18:00:00+00:00",
+      "updated": "2026-12-15T18:00:00+00:00",
+      "summary": "A split image comparing branching pink underwater coral on the left to intricate metallic cables on the right.",
+      "source": "blog",
+      "group_ids": [
+        "google-research"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/research/rss/",
+      "blog_label": "Google Research Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-gemini-4-accelerating-science-ad3ccd91",
+      "kind": "blog",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published": "2026-12-15T17:30:00+00:00",
+      "updated": "2026-12-15T17:30:00+00:00",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "source": "blog",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/google-deepmind/rss/",
+      "blog_label": "Google DeepMind Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.25280",
+      "kind": "paper",
+      "title": "Zero Entropy Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.25280",
+      "published": "2026-12-15T16:30:56+00:00",
+      "updated": "2026-12-15T16:30:56+00:00",
+      "summary": "In speculative decoding, a lightweight draft model proposes a sequence of tokens that a target language model then verifies in parallel across the sequence dimension. A key challenge of speculative decoding is the entropy of the target model can be large, the distribution is unpredictable, and therefore speculation is statistically challenging. However, by fixing the random bits used for stochastic sampling, the target rollout becomes deterministic. In this work we investigate Zero Entropy Speculative Decoding, a natural class of inference algorithms that exploits this fixed randomness to accelerate speculation. Our first algorithm, Zero Entropy Speculation (ZE), is an exact decoding algorithm that conditions on the fixed randomness to construct its draft tree. On the ten benchmarks of the DFlash-2 model release for Muse Glimmer 30B on a single H100 GPU, ZE achieves $1.15\\times$ the decoding throughput of DFlash-2. Our second algorithm, Monotone Zero Entropy Speculation (MZE), relaxes exactness while providing a certifiable counterfactual guarantee: at every prefix of the returned sequence, the next committed token is at least as likely under the target model as the token the target would draw at that prefix using the fixed randomness. Across 2,111 prompts from ten modern benchmarks, MZE achieves a $1.32\\times$ end-to-end decoding speedup over DFlash-2, whilst remaining within 1% of exact decoding in aggregate benchmark accuracy.",
+      "source": "arxiv",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "member_ids": [
+        "percy-liang"
+      ],
+      "member_names": [
+        "Percy Liang"
+      ],
+      "authors": [
+        "Morris Yau",
+        "Chris Re",
+        "Percy Liang"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "2612.25280",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.25280v1",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "blog-ai-science-research-december-2026-13e3dd0d",
+      "kind": "blog",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "published": "2026-12-15T15:00:00+00:00",
+      "updated": "2026-12-15T15:00:00+00:00",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "source": "blog",
+      "group_ids": [
+        "google-deepmind",
+        "google-research"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/google-deepmind/rss/",
+      "blog_label": "Google DeepMind Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-ai-economy-atlas-december-2026-08bc5c9b",
+      "kind": "blog",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "published": "2026-12-15T14:00:00+00:00",
+      "updated": "2026-12-15T14:00:00+00:00",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "source": "blog",
+      "group_ids": [
+        "google-research"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://blog.google/technology/research/rss/",
+      "blog_label": "Google Research Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-meesho-code-review-codex-42468cd9",
+      "kind": "blog",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "published": "2026-12-15T08:00:00+00:00",
+      "updated": "2026-12-15T08:00:00+00:00",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-enterprise-ai-in-2027-9e6976b3",
+      "kind": "blog",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published": "2026-12-15T06:00:00+00:00",
+      "updated": "2026-12-15T06:00:00+00:00",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.23433",
+      "kind": "paper",
+      "title": "Semi-Privileged Critics for Real-World RL",
+      "url": "https://arxiv.org/abs/2612.23433",
+      "published": "2026-12-14T23:15:50+00:00",
+      "updated": "2026-12-14T23:15:50+00:00",
+      "summary": "We introduce RL with Semi-Privileged Critics (SPC), which uses a frontier Vision-Language Model not only to assign intermediate rewards, but also to supply asymmetric state conditioning for critic learning in real-world off-policy reinforcement learning. SPC proposes to use frontier VLMs to extract two signals for the critic: (i) binary intermediate rewards upon verified subtask completions, and (ii) text-based high-level state attributes relevant to task-progress that are appended exclusively to the critic input. Intermediate rewards simplify credit assignment by shortening the horizons over which TD learning must bootstrap, while the state attributes simplify value estimation by supplying features that the critic would, otherwise, have to learn in latent space by predicting TD targets from raw observations. We find that this semi-privileged information substantially improves real-world RL. Across a suite of long-horizon, contact-rich manipulation tasks: including loading dishes into a dishrack, extracting credit cards from thin card holders, installing phones into protective cases, cleaning up a table, and unscrewing bottle caps, SPC improves success rates and increases execution throughput by 2.64x on average. Additional details and videos can be found at https://spc-rl.github.io",
+      "source": "arxiv",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [
+        "pieter-abbeel"
+      ],
+      "member_names": [
+        "Pieter Abbeel"
+      ],
+      "authors": [
+        "Himanshu Gaurav Singh",
+        "Fazal Mittu",
+        "Pieter Abbeel",
+        "Jitendra Malik",
+        "Angjoo Kanazawa",
+        "Abhishek Gupta"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "2612.23433",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23433v1",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "openalex",
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "blog-norad-tracks-santa-2026-10873621",
+      "kind": "blog",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published": "2026-12-14T20:00:00+00:00",
+      "updated": "2026-12-14T20:00:00+00:00",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-meet-skydive-b790784d",
+      "kind": "blog",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published": "2026-12-14T18:00:00+00:00",
+      "updated": "2026-12-14T18:00:00+00:00",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-is-insurance-the-answer-c25d04f7",
+      "kind": "blog",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "2026-12-14T18:00:00+00:00",
+      "updated": "2026-12-14T18:00:00+00:00",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-dan-huttenlocher-steps-down-dean-mit-sch-02403212",
+      "kind": "blog",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "published": "2026-12-14T18:00:00+00:00",
+      "updated": "2026-12-14T18:00:00+00:00",
+      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+      "source": "blog",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "blog_label": "MIT News · AI",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-small-model-edits-can-remove-ai-refusal--a3340212",
+      "kind": "blog",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "published": "2026-12-14T17:01:03+00:00",
+      "updated": "2026-12-14T17:01:03+00:00",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense persists appeared first on Microsoft Research .",
+      "source": "blog",
+      "group_ids": [
+        "microsoft-research"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://www.microsoft.com/en-us/research/feed/",
+      "blog_label": "Microsoft Research Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-preserving-human-understanding-1c451bf2",
+      "kind": "blog",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published": "2026-12-14T12:00:00+00:00",
+      "updated": "2026-12-14T12:00:00+00:00",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-bair-at-cdc-2026-30f85928",
+      "kind": "blog",
+      "title": "BAIR at CDC 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "published": "2026-12-14T09:00:00+00:00",
+      "updated": "2026-12-14T09:00:00+00:00",
+      "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15–18, 2026 Honolulu, Hawaiʻi All times HST · UTC−10 30 Papers With Berkeley-affiliated authors 28 Sess",
+      "source": "blog",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "blog_label": "BAIR Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-rosetta-neuron-scaling-4ca79f8c",
+      "kind": "blog",
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+      "published": "2026-12-14T08:00:00+00:00",
+      "updated": "2026-12-14T08:00:00+00:00",
+      "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with inc",
+      "source": "blog",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "blog_label": "BAIR Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-ollive-ai-decisions-api-e0dc445f",
+      "kind": "blog",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published": "2026-12-14T00:00:00+00:00",
+      "updated": "2026-12-14T00:00:00+00:00",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-mixi-codex-3de5e4cd",
+      "kind": "blog",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "published": "2026-12-14T00:00:00+00:00",
+      "updated": "2026-12-14T00:00:00+00:00",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-coderabbit-design-production-codex-d5a29221",
+      "kind": "blog",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published": "2026-12-14T00:00:00+00:00",
+      "updated": "2026-12-14T00:00:00+00:00",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-fdfo-52c6948f",
+      "kind": "blog",
+      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+      "published": "2026-12-13T09:00:00+00:00",
+      "updated": "2026-12-13T09:00:00+00:00",
+      "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer ar",
+      "source": "blog",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://bair.berkeley.edu/blog/feed.xml",
+      "blog_label": "BAIR Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-introducing-gpt-6-3-astra-fa61b62c",
+      "kind": "blog",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11T19:00:00+00:00",
+      "updated": "2026-12-11T19:00:00+00:00",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-research-shaping-the-future-of-ai-micros-0978d213",
+      "kind": "blog",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "published": "2026-12-11T02:00:19+00:00",
+      "updated": "2026-12-11T02:00:19+00:00",
+      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post ",
+      "source": "blog",
+      "group_ids": [
+        "microsoft-research"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://www.microsoft.com/en-us/research/feed/",
+      "blog_label": "Microsoft Research Blog",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-mozilla-firefox-security-db16fd4a",
+      "kind": "blog",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published": "2026-12-11T00:00:00+00:00",
+      "updated": "2026-12-11T00:00:00+00:00",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-investing-in-san-francisco-housing-b78c97f8",
+      "kind": "blog",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published": "2026-12-10T15:00:00+00:00",
+      "updated": "2026-12-10T15:00:00+00:00",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-honoring-human-rights-defenders-66d8e4b0",
+      "kind": "blog",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "published": "2026-12-10T14:00:00+00:00",
+      "updated": "2026-12-10T14:00:00+00:00",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-au-privacy-information-ce5a7311",
+      "kind": "blog",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "published": "2026-12-10T12:00:00+00:00",
+      "updated": "2026-12-10T12:00:00+00:00",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "blog-reconstructing-molecular-structures-with-2a026a58",
+      "kind": "blog",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published": "2026-12-10T08:00:00+00:00",
+      "updated": "2026-12-10T08:00:00+00:00",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "source": "blog",
+      "group_ids": [
+        "openai"
+      ],
+      "member_ids": [],
+      "member_names": [],
+      "authors": [],
+      "venue": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "",
+      "arxiv_id": "",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "blog_label": "OpenAI News",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "blog"
+      ]
+    },
+    {
+      "work_id": "2612.17731",
+      "kind": "paper",
+      "title": "Disentanglement from Nonlinear Task Sparsity",
+      "url": "https://arxiv.org/abs/2612.17731",
+      "published": "2026-12-10",
+      "updated": "2026-12-15T07:48:57.085620",
+      "summary": "In this work, we study representation learning through \\emph{sparsity} of the task: each task depends on only small subset of the factors in the representation. Prior work has theoretically shown that such representations can be recovered through sparsity-aware multi-task learning. However, practical realizations have been limited to linear task heads, limiting their scalability. Extending task sparsity to nonlinear predictors is challenging because sparsity is inherently discrete and therefore difficult to optimize with gradient-based methods. To address this challenge, we propose \\textbf{Disentanglement from Task Sparsity (DTS)}, a general sparsity-aware representation learning framework for recovering disentangled representations from nonlinear multi-task datasets. DTS formulates task sparsity as a task-conditioned binary masking problem, imposing sparsity only through the masking operation and allowing nonlinear task heads to learn from the masked features. Empirically, we evaluate DTS on a multi-task dataset generated following the CLEVR protocol~\\citep{johnson2017clevr}. We show that DTS recovers the underlying disentangled factors from nonlinear tasks and the learned representation enables strong OOD generalization through sparse downstream task learning. Finally, our analysis shows that both the masking architecture and the sparsity objective are crucial for learning disentangled representations from nonlinear tasks.",
+      "source": "openalex",
+      "group_ids": [
+        "berkeley-bair"
+      ],
+      "member_ids": [
+        "pieter-abbeel"
+      ],
+      "member_names": [
+        "Pieter Abbeel"
+      ],
+      "authors": [
+        "Kwanyoung Park",
+        "Kevin Frans",
+        "Pieter Abbeel"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "10.48550/arxiv.2612.17731",
+      "arxiv_id": "2612.17731",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.17731",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "openalex",
+        "arxiv"
+      ]
+    },
+    {
+      "work_id": "2612.16126",
+      "kind": "paper",
+      "title": "Live Imitation: Robot Learning in Minutes",
+      "url": "https://arxiv.org/abs/2612.16126",
+      "published": "2026-12-10",
+      "updated": "2026-12-14T07:07:11.269271",
+      "summary": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a randomly initialized policy, bypassing offline demonstration collection and pretraining. When precise human corrections are hard to provide, the data collected during live imitation can also seed residual RL, again without offline data. Across nine real-world bimanual tasks, live imitation, with optional RL, reaches 88 to 100% success on seven tasks in 17 to 40 minutes from robot power-on, and 63 to 69% on the two hardest tasks within an hour. On three of the four tasks where we compare against prior methods, it reaches high success before they even begin online learning. With the same online learning time, live imitation, with optional RL, outperforms prior human-in-the-loop imitation and RL methods by 12 to 25 percentage points with comparable or fewer online samples, even though these past methods use significant offline data and training.",
+      "source": "openalex",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "member_ids": [
+        "chelsea-finn"
+      ],
+      "member_names": [
+        "Chelsea Finn"
+      ],
+      "authors": [
+        "Aneesh Muppidi",
+        "Lars Ankile",
+        "John Hua Yao",
+        "Ajay Sridhar",
+        "Brian Kim",
+        "Chelsea Finn"
+      ],
+      "venue": "arXiv",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "doi": "10.48550/arxiv.2612.16126",
+      "arxiv_id": "2612.16126",
+      "primary_category": "",
+      "categories": [],
+      "pdf_url": "https://arxiv.org/pdf/2612.16126",
+      "feed_url": "",
+      "blog_label": "",
+      "summary_cn": "",
+      "fetch_date": "2026-12-17",
+      "sources": [
+        "openalex"
+      ]
+    }
+  ],
+  "source_stats": {
+    "openalex": 3,
+    "arxiv": 4,
+    "blog": 33
+  },
+  "kind_stats": {
+    "blog": 32,
+    "paper": 5
+  }
+}
