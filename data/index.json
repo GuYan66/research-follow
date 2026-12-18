@@ -11082,7 +11082,161 @@
       "venue": "arXiv",
       "citation_count": 0,
       "path": "works/works-2026-12-17.json"
+    },
+    "blog-to-adapt-ai-model-to-small-device-keep-t-0595fb71": {
+      "work_id": "blog-to-adapt-ai-model-to-small-device-keep-t-0595fb71",
+      "kind": "blog",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "date": "2026-12-18",
+      "published": "2026-12-17T21:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "2612.29411": {
+      "work_id": "2612.29411",
+      "kind": "paper",
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "date": "2026-12-18",
+      "published": "2026-12-17T18:56:28+00:00",
+      "arxiv_id": "2612.29411",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "blog-global-post-election-report-27a69315": {
+      "work_id": "blog-global-post-election-report-27a69315",
+      "kind": "blog",
+      "title": "Global post-election report",
+      "date": "2026-12-18",
+      "published": "2026-12-17T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "blog-research-activation-fund-8be113a9": {
+      "work_id": "blog-research-activation-fund-8be113a9",
+      "kind": "blog",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "date": "2026-12-18",
+      "published": "2026-12-17T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "blog-embeddinggemma-biomed-e611b6eb": {
+      "work_id": "blog-embeddinggemma-biomed-e611b6eb",
+      "kind": "blog",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "date": "2026-12-18",
+      "published": "2026-12-17T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "blog-green-light-ask-a-scientist-video-18a5c745": {
+      "work_id": "blog-green-light-ask-a-scientist-video-18a5c745",
+      "kind": "blog",
+      "title": "Here’s how we help cities time traffic lights to cut emissions.",
+      "date": "2026-12-18",
+      "published": "2026-12-17T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-research"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "blog-green-light-traffic-reduction-d0574421": {
+      "work_id": "blog-green-light-traffic-reduction-d0574421",
+      "kind": "blog",
+      "title": "Inside our project to curb stop-and-go traffic",
+      "date": "2026-12-18",
+      "published": "2026-12-17T17:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-research"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "blog-ai-creativity-artists-lessons-2026-98714e57": {
+      "work_id": "blog-ai-creativity-artists-lessons-2026-98714e57",
+      "kind": "blog",
+      "title": "What artists taught us about creative tools in 2026",
+      "date": "2026-12-18",
+      "published": "2026-12-17T14:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "2612.28402": {
+      "work_id": "2612.28402",
+      "kind": "paper",
+      "title": "MARINER: Measuring and Modeling Repetition Harm for Multi-Epoch Data Mixing",
+      "date": "2026-12-18",
+      "published": "2026-12-17T11:04:57+00:00",
+      "arxiv_id": "2612.28402",
+      "group_ids": [
+        "stanford-ai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "2612.27954": {
+      "work_id": "2612.27954",
+      "kind": "paper",
+      "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+      "date": "2026-12-18",
+      "published": "2026-12-17T05:38:20+00:00",
+      "arxiv_id": "2612.27954",
+      "group_ids": [
+        "meta-fair"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
+    },
+    "blog-perfectted-d741e974": {
+      "work_id": "blog-perfectted-d741e974",
+      "kind": "blog",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "date": "2026-12-18",
+      "published": "2026-12-17T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-18.json"
     }
   },
-  "last_updated": "2026-12-17T05:59:48.163510+00:00"
+  "last_updated": "2026-12-18T05:31:35.532144+00:00"
 }
