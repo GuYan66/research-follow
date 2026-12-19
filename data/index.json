@@ -11236,7 +11236,134 @@
       "venue": "",
       "citation_count": 0,
       "path": "works/works-2026-12-18.json"
+    },
+    "blog-2026-google-year-in-review-fd1fd3d7": {
+      "work_id": "blog-2026-google-year-in-review-fd1fd3d7",
+      "kind": "blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "date": "2026-12-19",
+      "published": "2026-12-18T16:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "google-deepmind",
+        "google-research"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-19.json"
+    },
+    "blog-concerto-biosciences-tapping-into-power--369ba741": {
+      "work_id": "blog-concerto-biosciences-tapping-into-power--369ba741",
+      "kind": "blog",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "date": "2026-12-19",
+      "published": "2026-12-18T16:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "mit-csail"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-19.json"
+    },
+    "blog-human-oversight-of-ai-research-57e11d20": {
+      "work_id": "blog-human-oversight-of-ai-research-57e11d20",
+      "kind": "blog",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "date": "2026-12-19",
+      "published": "2026-12-18T11:30:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-19.json"
+    },
+    "blog-how-we-built-intelligent-ui-dd5c95fb": {
+      "work_id": "blog-how-we-built-intelligent-ui-dd5c95fb",
+      "kind": "blog",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "date": "2026-12-19",
+      "published": "2026-12-18T08:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-19.json"
+    },
+    "blog-introducing-gpt-live-1-2-f574301e": {
+      "work_id": "blog-introducing-gpt-live-1-2-f574301e",
+      "kind": "blog",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "date": "2026-12-19",
+      "published": "2026-12-18T08:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-19.json"
+    },
+    "blog-abundance-wealth-counselors-c4e1d59c": {
+      "work_id": "blog-abundance-wealth-counselors-c4e1d59c",
+      "kind": "blog",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "date": "2026-12-19",
+      "published": "2026-12-18T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-19.json"
+    },
+    "blog-qodo-9730b63c": {
+      "work_id": "blog-qodo-9730b63c",
+      "kind": "blog",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "date": "2026-12-19",
+      "published": "2026-12-18T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-19.json"
+    },
+    "blog-market-beyond-your-means-4857f16b": {
+      "work_id": "blog-market-beyond-your-means-4857f16b",
+      "kind": "blog",
+      "title": "Market beyond your means",
+      "date": "2026-12-19",
+      "published": "2026-12-18T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-19.json"
+    },
+    "blog-faster-inference-with-etched-cc20da5f": {
+      "work_id": "blog-faster-inference-with-etched-cc20da5f",
+      "kind": "blog",
+      "title": "From better models to faster inference with Etched",
+      "date": "2026-12-19",
+      "published": "2026-12-18T00:00:00+00:00",
+      "arxiv_id": "",
+      "group_ids": [
+        "openai"
+      ],
+      "venue": "",
+      "citation_count": 0,
+      "path": "works/works-2026-12-19.json"
     }
   },
-  "last_updated": "2026-12-18T05:31:35.532144+00:00"
+  "last_updated": "2026-12-19T05:21:08.237808+00:00"
 }
